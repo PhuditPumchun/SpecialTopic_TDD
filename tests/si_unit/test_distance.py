@@ -23,5 +23,15 @@ class TestDistance(unittest.TestCase):
         #Assert
         self.assertEqual(result, expected)
 
+    def test_1km_to_2000m(self):
+        """Convert 2 km to 1000 m"""
+        # Arrange
+        src_distance = 2
+        expected = 2000
+        # Act
+        result = km2m(src_distance)
+        #Assert
+        self.assertEqual(result, expected)
+
 
 

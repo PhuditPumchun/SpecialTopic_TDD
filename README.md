@@ -9,6 +9,7 @@ unitconversion
             +distance.py
             +mass.py
     +-tests
+        +__init__.py
         +siunit
             +__init__.py
             + test_distance.py
