@@ -4,7 +4,6 @@
 import unittest
 
 # 3rd Party Library
-
 # Project Library
 from src.si_unit.distance import km2m
 
