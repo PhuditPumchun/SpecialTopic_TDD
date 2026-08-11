@@ -6,8 +6,7 @@ import unittest
 # 3rd Party Library
 
 # Project Library
-from si_unit.distance import km2m
-
+from src.si_unit.distance import km2m
 
 class TestDistance(unittest.TestCase):
     """Test cases for distance"""
