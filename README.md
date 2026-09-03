@@ -8,6 +8,9 @@ unitconversion
             +__init__.py
             +distance.py
             +mass.py
+        + currency
+        
+
     +-tests
         +__init__.py
         +siunit
