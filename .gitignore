@@ -1,0 +1,33 @@
+# Environment variables (สำคัญมาก ไม่ควรอัปขึ้น Git)
+.env
+.env.*
+
+# VS Code settings & workspace
+.vscode/
+*.code-workspace
+
+# Compressed / Archive files (เช่น 66363932_HW1.zip)
+*.zip
+*.rar
+*.7z
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Testing & Coverage (สำหรับโปรเจกต์ TDD)
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS generated files
+.DS_Store
+Thumbs.db
